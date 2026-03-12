@@ -1,0 +1,10 @@
+.implementation {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+
+    .implementation-content {
+        display: flex;
+        flex: 1;
+    }
+}
